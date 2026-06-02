@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-950 text-gray-100;
+  }
+  input, textarea, select {
+    @apply bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-gray-100 text-sm focus:outline-none focus:border-indigo-500 w-full;
+  }
+  label {
+    @apply block text-xs font-medium text-gray-400 mb-1;
+  }
+}
